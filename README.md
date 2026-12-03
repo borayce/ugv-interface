@@ -28,7 +28,7 @@ The system is built on a decoupled architecture, simulating a typical edge compu
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/borayce/ugv-interface.git](https://github.com/borayce/ugv-interface.git)
+    git clone https://github.com/borayce/ugv-interface.git
     cd ugv-interface
     ```
 2.  **Install backend dependencies:**
